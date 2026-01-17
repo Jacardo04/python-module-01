@@ -5,7 +5,7 @@ class Plants:
         self.age = age
 
     def grow(self):
-        self.height += 1.4
+        self.height += 1
 
     def age_up(self):
         self.age += 7
@@ -22,14 +22,15 @@ def ft_plant_growth():
     day = 1
 
     while day <= 7:
-        if day:
-            for plant in plants:
-                plant.age_up()
-                plant.grow()
+        print("== Day ==", day)
+
         for plant in plants:
             print(plant.get_info())
 
-        print("== Day ==", day)
+        for plant in plants:
+            plant.age_up()
+            plant.grow()
+
         day += 6
 
 

@@ -1,5 +1,6 @@
 class SecurePlant:
     def __init__(self, name, height, age):
+        '''class list of plants with height and age + security functions'''
         self.name = name
         self.height = 0
         self.age = 0
@@ -37,7 +38,7 @@ class SecurePlant:
 
     def get_age(self):
         return self._age
-    
+
     def get_info(self):
         return f"{self.name}: {self._height} cm, {self._age} days old"
 
